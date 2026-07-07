@@ -26,12 +26,16 @@ python3 -m pip install tensorflow[and-cuda]
 # python3 -m pip install tensorflow
 
 
+# NOTE: tensorflow-2.21.0 for GPU uses cuDNN 9.3 and CUDA 12.5
+# https://www.tensorflow.org/install/source#tested_build_configurations
+
+
 # --------------------
 # Verify the GPU setup
 # --------------------
 python3 -c "import tensorflow as tf; print('TensorFlow version:', tf.__version__); print(tf.config.list_physical_devices('GPU'))"
 
-# NOTE: Using CUDA 12.9.2
+# NOTE: When using CUDA 12.9.2
 
 # WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
 # I0000 00:00:1783348372.495756  921616 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
