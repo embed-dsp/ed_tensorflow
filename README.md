@@ -31,6 +31,7 @@ Then type the following command:
 * https://www.tensorflow.org
 * https://www.tensorflow.org/install
 * https://www.tensorflow.org/install/gpu
+* https://www.tensorflow.org/install/source
 
 ### GitHub
 
